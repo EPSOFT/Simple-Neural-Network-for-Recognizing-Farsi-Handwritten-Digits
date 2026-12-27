@@ -1,0 +1,16 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+ENV/
+
+# Dataset binaries & local artifacts
+data/*.mat
+*.h5
+*.keras
+.DS_Store
+Thumbs.db
